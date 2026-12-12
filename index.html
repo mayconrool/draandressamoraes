@@ -1,0 +1,1167 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Andressa Moraes Odontologia</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&family=Source+Sans+3:wght@300;400;600;700&display=swap">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+/* Layout: réplica fiel da referência 2576px — tudo medido em "px de referência" (--px) e escalado pela largura da tela.
+   Visual único (claro) por escolha: a página precisa ser idêntica ao layout aprovado. */
+:root{
+  --px: calc(min(100vw, 2200px) / 2576);
+  --white:#ffffff;
+  --ink:#3d3d3d;
+  --body:#454545;
+  --copper:#b5654c;
+  --copper-nav:#b3674f;
+  --btn-bg:#f9f7f6;
+  --shadow:rgba(181,101,76,.55);
+  --display:"Source Sans 3","Source Sans Pro","Segoe UI",Arial,sans-serif;
+  --nav:"Roboto","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--body);font-family:var(--display);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--copper);outline-offset:4px;border-radius:6px}
+
+/* ---------- HEADER ---------- */
+.header{background:var(--white);position:relative;z-index:2}
+.header-inner{
+  position:relative;max-width:2200px;margin:0 auto;height:calc(218 * var(--px));
+  padding-left:max(calc(122 * var(--px)), env(safe-area-inset-left,0px));
+  padding-right:max(calc(96 * var(--px)), env(safe-area-inset-right,0px));
+  display:flex;align-items:center;justify-content:space-between;
+}
+.logo{display:block;width:calc(196 * var(--px));margin-top:calc(2 * var(--px))}
+.logo img{display:block;width:100%;height:auto}
+.nav{position:absolute;left:calc(680 * var(--px));top:50%;transform:translateY(-50%);display:flex;gap:calc(72 * var(--px))}
+.nav a{font-family:var(--nav);font-weight:300;font-size:calc(53 * var(--px));color:var(--copper-nav);letter-spacing:-.01em;white-space:nowrap;transition:opacity .2s}
+.nav a:hover{opacity:.7}
+.social{display:flex;gap:calc(10 * var(--px));margin-top:calc(-6 * var(--px))}
+.social a{display:block;width:calc(60 * var(--px));transition:transform .2s}
+.social a:hover{transform:translateY(-2px)}
+.social img{display:block;width:100%;height:auto}
+
+/* ---------- HERO ---------- */
+/* a hero ocupa a primeira tela inteira: menu em cima, faixa de destaques embaixo */
+:root{--header-h:calc(218 * var(--px));--ticker-h:clamp(58px,4.6vw,84px)}
+.hero{
+  position:relative;display:flex;
+  /* imagem inteira, sem zoom: largura total, apoiada embaixo; o espaço extra em cima usa a mesma cor clara do topo da foto */
+  background:
+    linear-gradient(#fff,rgba(255,255,255,0)) right 0 bottom calc(100vw * 1238 / 2576 - 26px) / 32% 26px no-repeat,
+    #ffffff url("img/hero-bg.jpg") center bottom / 100% auto no-repeat;
+  aspect-ratio:2576 / 1238;max-width:100%;
+  min-height:calc(100vh - var(--header-h) - var(--ticker-h));
+  min-height:calc(100svh - var(--header-h) - var(--ticker-h));
+}
+/* dente com filamentos em cobre no espaço livre acima da foto (telas altas) */
+.hero{container-type:inline-size}
+.hero-deco{
+  position:absolute;left:0;right:0;top:0;z-index:1;pointer-events:none;overflow:visible;
+  height:calc(100% - 100vw * 1238 / 2576);height:calc(100% - 100cqw * 1238 / 2576);
+  display:flex;align-items:center;justify-content:center;opacity:.1875;
+  transform:translateY(24%);
+}
+.hero-deco-canvas{position:absolute;inset:0;width:100%;height:100%;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 84%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 12%,#000 84%,transparent 100%)}
+.hero-deco-tooth{position:relative;height:140%;display:flex;justify-content:center;will-change:transform}
+.hero-deco img{position:relative;height:100%;width:auto;max-width:none;opacity:1;animation:none;
+  -webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
+.hero-deco-glow{position:absolute;left:50%;top:50%;width:46vh;height:46vh;max-width:60%;transform:translate(-50%,-50%);border-radius:50%;
+  background:radial-gradient(circle,rgba(233,165,135,.35),rgba(233,165,135,0) 65%);animation:deco-pulse 4.5s ease-in-out infinite}
+.hero-deco.is-off{display:none}
+/* emenda suave entre a faixa branca e o topo da foto (sem clarear o cabelo da doutora) */
+.hero::after{content:"";position:absolute;left:0;right:0;z-index:0;pointer-events:none;height:170px;
+  top:calc(100% - 100vw * 1238 / 2576);top:calc(100% - 100cqw * 1238 / 2576);
+  background:linear-gradient(#fff,rgba(255,255,255,0));
+  -webkit-mask-image:linear-gradient(90deg,#000 55%,transparent 74%);mask-image:linear-gradient(90deg,#000 55%,transparent 74%)}
+.hero-deco-glow{display:none}
+.hero-inner{z-index:2}
+@keyframes deco-float{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-8px) scale(1.015)}}
+@keyframes deco-pulse{0%,100%{opacity:.55;transform:translate(-50%,-50%) scale(.92)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.06)}}
+.hero-inner{
+  position:relative;flex:1;width:100%;max-width:2200px;margin:0 auto;
+  /* texto preso à base, como a foto: cada linha mantém a mesma altura em relação à doutora;
+     o espaço extra das telas mais altas vira respiro acima, entre o menu e o conjunto */
+  display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;
+  padding-left:max(calc(198 * var(--px)), env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+  padding-top:calc(236 * var(--px));padding-bottom:calc(100 * var(--px));
+}
+h1{
+  margin:0;font-family:var(--display);font-weight:700;color:var(--ink);
+  font-size:calc(129 * var(--px));line-height:calc(141 * var(--px));letter-spacing:-.012em;
+  text-transform:uppercase;
+}
+h1 em{font-style:normal;color:var(--copper)}
+.lead{
+  margin:calc(46 * var(--px)) 0 0 calc(9 * var(--px));
+  font-size:calc(43 * var(--px));line-height:calc(54 * var(--px));color:var(--body);letter-spacing:-.008em;
+}
+.lead strong{color:var(--copper);font-weight:700;text-transform:uppercase}
+.cta{
+  position:relative;margin:calc(115 * var(--px)) 0 0 calc(-8 * var(--px));flex:none;
+  width:calc(476 * var(--px));height:calc(156 * var(--px));
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  background:var(--btn-bg);border-radius:999px;
+  box-shadow:0 0 calc(22 * var(--px)) calc(2 * var(--px)) var(--shadow);
+  font-weight:700;color:var(--copper);text-transform:uppercase;
+  font-size:calc(55 * var(--px));line-height:calc(58 * var(--px));letter-spacing:-.01em;
+  transition:transform .25s, box-shadow .25s;
+}
+.cta:hover{transform:translateY(-3px);box-shadow:0 0 calc(30 * var(--px)) calc(4 * var(--px)) var(--shadow)}
+.br-d{display:inline}
+.hero-photo{display:none}
+
+/* ---------- MOBILE / TABLET ---------- */
+@media (max-width: 860px){
+  .header-inner{height:auto;padding-block:14px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));flex-wrap:wrap;row-gap:10px}
+  .logo{width:84px;margin:0}
+  .social{gap:6px;margin:0}
+  .social a{width:34px}
+  .nav{position:static;transform:none;order:3;width:100%;justify-content:center;flex-wrap:wrap;gap:6px 18px;border-top:1px solid #f0e3de;padding-top:10px}
+  .nav a{font-size:clamp(15px,4.2vw,20px)}
+  .hero{display:block;min-height:0;aspect-ratio:auto;background-size:auto 100%;background-position:12% top}
+  .hero-inner{display:block}
+  .hero-deco{display:none}
+  .hero::after{display:none}
+  .hero::before{content:"";position:absolute;inset:0;background:rgba(247,244,242,.82)}
+  .hero-inner{padding-top:36px;padding-bottom:0;padding-left:max(16px,env(safe-area-inset-left,0px))}
+  .hero-photo{display:block;position:relative;width:100%;aspect-ratio:1/1;max-width:100%;margin-top:28px;background:url("img/hero-bg.jpg") 100% top / auto 100% no-repeat}
+  .hero-photo::before{content:"";position:absolute;inset:0 0 auto;height:22%;background:linear-gradient(180deg,#f6f3f1,rgba(246,243,241,0))}
+  h1{font-size:clamp(30px,8.6vw,46px);line-height:1.08}
+  .lead{margin:18px 0 0;font-size:clamp(16px,4.4vw,19px);line-height:1.42;max-width:34em}
+  .br-d{display:none}
+  .cta{position:relative;left:auto;top:auto;margin-top:26px;width:auto;height:auto;display:inline-flex;padding:16px 34px;font-size:clamp(18px,5vw,22px);line-height:1.05;box-shadow:0 0 16px 1px var(--shadow)}
+}
+/* ---------- SERVIÇOS ---------- */
+.services{
+  --line:#ecdcd5;
+  --line-soft:#f1e6e1;
+  --chip:#f8efeb;
+  --muted:#6f6763;
+  background:var(--white);
+  padding-block:clamp(56px,7vw,104px) clamp(64px,8vw,120px);
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+  scroll-margin-top:12px;
+}
+.services-inner{max-width:1240px;margin:0 auto}
+.services-head{text-align:center;max-width:860px;margin:0 auto}
+.eyebrow{margin:0;font-family:var(--display);font-weight:600;font-size:clamp(13px,1.05vw,15px);letter-spacing:.42em;text-indent:.42em;text-transform:uppercase;color:var(--copper)}
+.services h2{
+  margin:clamp(14px,1.4vw,20px) 0 0;font-family:var(--display);font-weight:700;color:var(--ink);
+  text-transform:uppercase;font-size:clamp(30px,3.9vw,54px);line-height:1.06;letter-spacing:-.012em;text-wrap:balance;
+}
+.services h2 em{font-style:normal;color:var(--copper)}
+.rule{display:block;width:72px;height:2px;margin:clamp(22px,2.2vw,30px) auto 0;border-radius:2px;
+  background:linear-gradient(90deg,rgba(181,101,76,0),var(--copper) 30%,var(--copper) 70%,rgba(181,101,76,0))}
+.services-lead{margin:clamp(20px,2vw,28px) auto 0;max-width:46em;font-family:var(--display);font-weight:400;
+  font-size:clamp(17px,1.45vw,21px);line-height:1.55;color:var(--muted);text-wrap:pretty}
+
+.grid{list-style:none;padding:0;margin:clamp(40px,4.6vw,64px) 0 0;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,1.9vw,26px)}
+.card{
+  display:flex;flex-direction:column;min-width:0;
+  padding:clamp(24px,2.3vw,32px) clamp(22px,2.2vw,30px) clamp(24px,2.3vw,30px);
+  border:1px solid var(--line);border-radius:22px;background:var(--white);
+  transition:border-color .3s, box-shadow .3s, transform .3s;
+}
+.card:hover{border-color:#dfc3b8;box-shadow:0 14px 34px -18px rgba(181,101,76,.38);transform:translateY(-3px)}
+.icon{width:58px;height:58px;border-radius:50%;background:var(--chip);display:grid;place-items:center;color:var(--copper)}
+.icon svg{width:33px;height:33px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.card h3{margin:clamp(22px,2.2vw,28px) 0 0;font-family:var(--display);font-weight:700;color:var(--ink);
+  text-transform:uppercase;font-size:clamp(19px,1.6vw,22px);line-height:1.15;letter-spacing:.005em}
+.card p{margin:12px 0 0;font-family:var(--display);font-weight:400;font-size:clamp(16px,1.25vw,17.5px);line-height:1.58;color:var(--muted)}
+.card-cta{
+  margin-top:auto;display:flex;align-items:center;justify-content:center;gap:9px;
+  min-height:46px;padding:10px 14px;white-space:nowrap;border:1px solid var(--line);border-radius:999px;
+  font-family:var(--display);font-weight:700;font-size:15.5px;letter-spacing:.01em;color:var(--copper);
+  transition:background-color .25s,color .25s,border-color .25s,box-shadow .25s;
+}
+.card-body{flex:1 1 auto;padding-bottom:26px}
+.card-cta svg{width:17px;height:17px;flex:none;fill:currentColor}
+.card-cta:hover{background:var(--copper);border-color:var(--copper);color:var(--white);box-shadow:0 0 16px 1px var(--shadow)}
+
+/* empilhamento ao rolar */
+.stack{margin-top:clamp(40px,4.6vw,64px);display:flex;flex-direction:column;gap:clamp(16px,1.9vw,26px)}
+.stack .grid{margin:0}
+.stack-row{
+  position:sticky;top:calc(28px + var(--i) * 18px);z-index:calc(var(--i) + 1);
+  transform-origin:50% 0;will-change:transform,opacity;
+}
+.stack-row + .stack-row .card{box-shadow:0 -14px 30px -20px rgba(80,40,28,.35),0 10px 24px -20px rgba(80,40,28,.3)}
+.stack-row + .stack-row .card:hover{box-shadow:0 14px 34px -18px rgba(181,101,76,.38)}
+@media (max-width:900px){
+  .stack{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,1.9vw,26px)}
+  .stack-row{display:contents}
+  .stack-row:last-child .card:last-child{grid-column:1/-1}
+}
+@media (max-width:560px){
+  .grid,.stack{grid-template-columns:1fr}
+  .eyebrow{letter-spacing:.3em;text-indent:.3em}
+}
+/* ---------- FAQ ---------- */
+.faq{
+  --faq-bg:var(--white);
+  --line:#ecdcd5;
+  --muted:#6f6763;
+  background:var(--faq-bg);
+  padding-block:clamp(64px,7.5vw,112px);
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+  scroll-margin-top:12px;
+}
+.faq-inner{max-width:880px;margin:0 auto}
+.faq-head{text-align:center}
+.faq h2{
+  margin:clamp(14px,1.4vw,20px) 0 0;font-family:var(--display);font-weight:700;color:var(--ink);
+  text-transform:uppercase;font-size:clamp(30px,3.9vw,54px);line-height:1.06;letter-spacing:-.012em;text-wrap:balance;
+}
+.faq h2 em{font-style:normal;color:var(--copper)}
+.faq-list{margin-top:clamp(36px,4vw,56px);display:flex;flex-direction:column;gap:14px}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:border-color .3s, box-shadow .3s}
+.faq-item[open]{border-color:#dfc3b8;box-shadow:0 14px 34px -22px rgba(181,101,76,.4)}
+.faq-item summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  padding:clamp(20px,2.2vw,28px) clamp(20px,2.4vw,32px);
+  font-family:var(--display);font-weight:700;text-transform:uppercase;color:var(--ink);
+  font-size:clamp(17px,1.5vw,21px);line-height:1.25;letter-spacing:.005em;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:hover{color:var(--copper)}
+.faq-item summary:focus-visible{outline:2px solid var(--copper);outline-offset:-4px;border-radius:22px}
+.faq-item summary svg{flex:none;width:22px;height:22px;fill:none;stroke:var(--copper);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.faq-item[open] summary svg{transform:rotate(180deg)}
+.faq-answer{border-top:1px solid var(--line);padding:clamp(18px,2vw,24px) clamp(20px,2.4vw,32px) clamp(22px,2.4vw,30px)}
+.faq-answer p{margin:0;max-width:62em;font-family:var(--display);font-weight:400;font-size:clamp(16px,1.3vw,18px);line-height:1.62;color:var(--muted)}
+.faq-answer strong{color:var(--copper);font-weight:600}
+
+/* ---------- BALÃO WHATSAPP FLUTUANTE ---------- */
+.wa-float{
+  --wa-ink:#2b2625; --wa-ink-2:#191615;
+  --wa-c1:#e9a587; --wa-c2:#c97556; --wa-c3:#9c4a33;
+  --wa-accent:#f0b49a;
+  position:fixed;z-index:50;
+  right:calc(20px + env(safe-area-inset-right,0px));
+  bottom:calc(20px + env(safe-area-inset-bottom,0px));
+  width:372px;height:196px;
+  transform-origin:100% 100%;
+  animation:wa-in .7s cubic-bezier(.2,.8,.2,1) .4s both;
+}
+.wa-link{position:absolute;inset:0;display:block;color:var(--white);text-decoration:none;border-radius:24px}
+.wa-link:focus-visible{outline:none}
+.wa-link:focus-visible .wa-box{outline:3px solid var(--copper);outline-offset:3px}
+.wa-box{
+  position:absolute;left:44px;right:0;bottom:0;height:116px;
+  border:4px solid var(--white);border-radius:24px;
+  background:
+    radial-gradient(120% 140% at 0% 0%, rgba(255,255,255,.08), rgba(255,255,255,0) 55%),
+    linear-gradient(160deg,var(--wa-ink),var(--wa-ink-2));
+  box-shadow:0 18px 40px -14px rgba(60,30,20,.55), 0 2px 6px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.06);
+  transition:transform .3s, box-shadow .3s;
+}
+.wa-text{
+  position:absolute;left:64px;top:50%;transform:translateY(-50%);
+  font-family:var(--display);font-weight:600;font-size:19px;line-height:1.08;letter-spacing:-.005em;
+  color:var(--white);text-shadow:0 1px 2px rgba(0,0,0,.35);
+}
+.wa-text strong{font-weight:700;color:var(--wa-accent)}
+.wa-doc{
+  position:absolute;right:4px;bottom:4px;width:148px;height:auto;
+  border-bottom-right-radius:20px;pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24%);mask-image:linear-gradient(90deg,transparent 0,#000 24%);
+  filter:drop-shadow(0 6px 10px rgba(0,0,0,.28));
+  transition:transform .35s;transform-origin:50% 100%;
+}
+.wa-icon{position:absolute;left:0;bottom:12px;width:96px;height:96px;filter:drop-shadow(0 8px 12px rgba(80,35,20,.38));transition:transform .3s}
+.wa-icon svg{display:block;width:100%;height:100%}
+.wa-icon::after{
+  content:"";position:absolute;left:12px;top:10px;width:70px;height:70px;border-radius:50%;
+  box-shadow:0 0 0 0 rgba(201,117,86,.55);animation:wa-pulse 2.6s ease-out 1.4s infinite;
+}
+.wa-link:hover .wa-box{transform:translateY(-2px);box-shadow:0 22px 46px -14px rgba(60,30,20,.6),0 2px 6px rgba(0,0,0,.18)}
+.wa-link:hover .wa-icon{transform:rotate(-8deg) scale(1.04)}
+.wa-link:hover .wa-doc{transform:translateY(-3px)}
+.wa-close{
+  position:absolute;left:34px;top:70px;z-index:2;width:24px;height:24px;border-radius:50%;
+  display:grid;place-items:center;padding:0;cursor:pointer;
+  border:2px solid var(--white);background:var(--wa-ink);color:var(--white);
+  box-shadow:0 2px 6px rgba(0,0,0,.25);opacity:0;transition:opacity .25s;
+}
+.wa-close svg{width:11px;height:11px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;fill:none}
+.wa-float:hover .wa-close,.wa-close:focus-visible{opacity:1}
+.wa-close:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
+/* recolhido: só o ícone */
+.wa-float.is-min{width:96px;height:108px}
+.wa-float.is-min .wa-box,.wa-float.is-min .wa-doc,.wa-float.is-min .wa-close{display:none}
+.wa-float.is-min .wa-icon{bottom:0}
+@keyframes wa-in{from{transform:translateY(24px) scale(var(--wa-scale,1));opacity:0}to{transform:translateY(0) scale(var(--wa-scale,1));opacity:1}}
+@keyframes wa-pulse{0%{box-shadow:0 0 0 0 rgba(201,117,86,.5)}70%,100%{box-shadow:0 0 0 18px rgba(201,117,86,0)}}
+@media (hover:none){.wa-close{opacity:1}}
+@media (max-width:560px){
+  .wa-float{--wa-scale:.72;transform:scale(.72);right:calc(10px + env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px))}
+}
+
+/* ---------- FAIXA DE DESTAQUES (carrossel) ---------- */
+.ticker{
+  position:relative;z-index:3;overflow:hidden;
+  background:
+    radial-gradient(60% 180% at 92% 120%, rgba(255,255,255,.10), rgba(255,255,255,0) 60%),
+    linear-gradient(100deg,#c27358 0%,var(--copper) 45%,#9a4c36 100%);
+  box-shadow:0 5px 9px -5px rgba(110,50,32,.45);
+}
+.ticker-track{display:flex;width:max-content;animation:ticker 38s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-list{display:flex;flex:none;margin:0;padding:0;list-style:none}
+.ticker-list li{
+  display:flex;align-items:center;gap:12px;white-space:nowrap;
+  padding:0 clamp(17px,2vw,31px);height:var(--ticker-h);
+  font-family:var(--display);font-weight:600;font-size:clamp(14px,1.15vw,17px);
+  letter-spacing:.12em;text-transform:uppercase;color:var(--white);
+}
+.ticker-list li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--white);flex:none;box-shadow:0 0 0 3px rgba(255,255,255,.18)}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- RESULTADOS (antes e depois) ---------- */
+.results{
+  --res-bg:#f7f4f2;--line:#ecdcd5;--muted:#6f6763;
+  --ph-before:#e6dfdb;--ph-before-2:#d8cfca;--ph-after:#f6e7e0;--ph-after-2:#ecd3c8;
+  background:var(--res-bg);
+  padding-block:clamp(64px,7.5vw,112px);
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+  scroll-margin-top:12px;
+}
+.results-inner{max-width:1240px;margin:0 auto}
+.results-head{text-align:center;max-width:760px;margin:0 auto}
+.results h2{
+  margin:clamp(14px,1.4vw,20px) 0 0;font-family:var(--display);font-weight:700;color:var(--ink);
+  text-transform:uppercase;font-size:clamp(30px,3.9vw,54px);line-height:1.06;letter-spacing:-.012em;text-wrap:balance;
+}
+.results h2 em{font-style:normal;color:var(--copper)}
+.results-lead{margin:clamp(20px,2vw,26px) auto 0;font-family:var(--display);font-size:clamp(17px,1.45vw,20px);line-height:1.55;color:var(--muted)}
+.results-lead svg{width:1.2em;height:1.2em;vertical-align:-.25em;margin-right:.35em;fill:none;stroke:var(--copper);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ba-grid{list-style:none;padding:0;margin:clamp(40px,4.6vw,60px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3.2vw,44px) clamp(16px,1.9vw,26px)}
+.ba-item{min-width:0;display:flex;flex-direction:column;gap:16px}
+.ba{
+  --pos:50%;
+  position:relative;aspect-ratio:455 / 222;max-width:100%;overflow:hidden;border-radius:10px;
+  background:var(--ph-before);cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none;
+  box-shadow:0 18px 34px -20px rgba(80,40,28,.45),0 2px 6px rgba(80,40,28,.08);
+}
+.ba-layer{position:absolute;inset:0}
+.ba-layer img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.ba-before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+/* espaço reservado até chegarem as fotos reais */
+.ba-ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+  font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.ba-ph svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.ba-after .ba-ph{padding-left:50%;background:radial-gradient(90% 120% at 70% 30%,var(--ph-after),var(--ph-after-2));color:var(--copper)}
+.ba-before .ba-ph{padding-right:50%;background:radial-gradient(90% 120% at 30% 30%,var(--ph-before),var(--ph-before-2));color:#857a75}
+.ba-tag{position:absolute;top:10px;z-index:2;padding:4px 10px;border-radius:999px;font-family:var(--display);font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  background:rgba(43,38,37,.55);color:var(--white);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);transition:opacity .2s;pointer-events:none}
+.ba-tag--before{left:10px}
+.ba-tag--after{right:10px;background:rgba(181,101,76,.82)}
+.ba-handle{position:absolute;top:0;bottom:0;left:var(--pos);z-index:3;width:2px;margin-left:-1px;background:var(--white);box-shadow:0 0 6px rgba(0,0,0,.25);pointer-events:none}
+.ba-knob{position:absolute;top:50%;left:50%;width:40px;height:40px;transform:translate(-50%,-50%);border-radius:50%;
+  border:2px solid var(--white);background:rgba(43,38,37,.32);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);
+  display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.25);transition:transform .2s, background-color .2s}
+.ba-knob svg{width:22px;height:22px;fill:var(--white)}
+.ba:hover .ba-knob,.ba.is-drag .ba-knob{transform:translate(-50%,-50%) scale(1.1);background:var(--copper)}
+.ba-range{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+.ba:has(.ba-range:focus-visible){outline:3px solid var(--copper);outline-offset:3px}
+.ba.is-anim{transition:none}
+.ba-cap{margin:0;text-align:center;font-family:var(--display);font-weight:400;font-size:clamp(16px,1.25vw,17.5px);line-height:1.45;color:var(--body);text-wrap:balance}
+.ba-cap.is-todo{color:#a59a95;font-style:italic}
+@media (max-width:980px){.ba-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ba-grid .ba-item:last-child:nth-child(odd){grid-column:1/-1;max-width:calc(50% - 13px);justify-self:center;width:100%}}
+@media (max-width:600px){.ba-grid{grid-template-columns:1fr}.ba-grid .ba-item:last-child:nth-child(odd){max-width:none}}
+
+/* ---------- RODAPÉ ---------- */
+.footer{
+  --line:#ecdcd5;--muted:#6f6763;--soft:#9a8f8a;
+  background:var(--white);border-top:1px solid #f1e6e1;
+  padding-block:clamp(48px,5.5vw,80px) clamp(28px,3vw,40px);
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+  scroll-margin-top:12px;
+}
+.footer-inner{max-width:1240px;margin:0 auto}
+.footer-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr;gap:clamp(28px,3.5vw,56px)}
+.footer-col{min-width:0}
+.footer-brand img{display:block;width:96px;height:auto}
+.footer-brand p{margin:16px 0 0;max-width:22em;font-family:var(--display);font-size:16.5px;line-height:1.65;color:var(--body)}
+.footer h3{margin:6px 0 0;font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:var(--copper)}
+.footer address,.footer-list{margin:20px 0 0;padding:0;list-style:none;font-style:normal;font-family:var(--display);font-size:16.5px;line-height:1.9;color:var(--body)}
+.footer-list li{display:flex;align-items:center;gap:10px}
+.footer-list svg{width:18px;height:18px;flex:none;color:var(--copper)}
+.footer-list svg:not([fill]){fill:currentColor}
+.footer-list a{transition:color .2s}
+.footer-list a:hover{color:var(--copper)}
+.footer .todo{color:var(--soft);font-style:italic}
+.footer-bottom{margin-top:clamp(36px,4vw,56px);padding-top:clamp(20px,2vw,28px);border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;
+  font-family:var(--display);font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.footer-bottom p{margin:0}
+@media (max-width:980px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr}.footer-bottom{letter-spacing:.08em}}
+@media (max-width:860px){.footer{padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))}}
+
+/* ---------- NÚMEROS ---------- */
+.stats{
+  background:var(--white);
+  padding-block:0 clamp(64px,7vw,104px);
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+}
+.stats-box{
+  max-width:1240px;margin:0 auto;border-radius:18px;overflow:hidden;position:relative;
+  background:
+    radial-gradient(50% 120% at 88% 110%, rgba(255,255,255,.12), rgba(255,255,255,0) 60%),
+    radial-gradient(40% 90% at 8% -10%, rgba(255,255,255,.10), rgba(255,255,255,0) 60%),
+    linear-gradient(105deg,#c27358 0%,var(--copper) 45%,#9a4c36 100%);
+  box-shadow:0 22px 44px -26px rgba(110,50,32,.6);
+}
+.stats-list{list-style:none;margin:0;padding:clamp(40px,4.4vw,64px) clamp(16px,2vw,32px);
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(28px,3vw,40px) 16px}
+.stat{min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;color:var(--white)}
+.stat svg{width:clamp(52px,4.6vw,66px);height:clamp(52px,4.6vw,66px);fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;opacity:.95}
+.stat-num{margin:clamp(14px,1.6vw,22px) 0 0;font-family:var(--display);font-weight:700;font-size:clamp(40px,4.2vw,58px);line-height:1;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.stat-label{margin:10px 0 0;font-family:var(--display);font-weight:400;font-size:clamp(17px,1.6vw,22px);line-height:1.3;color:rgba(255,255,255,.92)}
+@media (max-width:860px){.stats-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ---------- CTA FINAL ---------- */
+.cta-final{
+  position:relative;overflow:hidden;isolation:isolate;
+  background:#2b2625 url("img/hero-bg.jpg") 85% 18% / cover no-repeat;
+  padding-block:clamp(14px,1.3vw,22px);
+  padding-left:max(clamp(14px,1.3vw,22px), env(safe-area-inset-left,0px));
+  padding-right:max(clamp(14px,1.3vw,22px), env(safe-area-inset-right,0px));
+}
+.cta-final::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(55% 90% at 50% 50%, rgba(43,38,37,.55), rgba(43,38,37,0) 100%),
+    linear-gradient(90deg, rgba(36,30,29,.88) 0%, rgba(43,36,34,.84) 45%, rgba(92,48,36,.80) 100%);
+  backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.cta-frame{
+  max-width:none;border:1px solid rgba(255,255,255,.22);border-radius:26px;
+  padding-block:clamp(64px,8vw,130px);
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+}
+.cta-final .eyebrow{color:#f0c3b0}
+.cta-final h2{margin:14px 0 0;max-width:18em;font-family:var(--display);font-weight:700;color:var(--white);
+  font-size:clamp(32px,4.2vw,60px);line-height:1.04;letter-spacing:-.015em;text-transform:uppercase;text-wrap:balance}
+.cta-final h2 em{font-style:normal;color:#f0b49a}
+.cta-final-lead{margin:clamp(18px,2vw,26px) 0 0;max-width:38em;font-family:var(--display);font-size:clamp(17px,1.5vw,21px);line-height:1.6;color:rgba(255,255,255,.88);text-wrap:pretty}
+.cta-final-btn{
+  margin-top:clamp(28px,3vw,40px);display:inline-flex;align-items:center;gap:10px;
+  padding:16px clamp(26px,2.6vw,38px);border-radius:999px;background:var(--btn-bg);color:var(--copper);
+  font-family:var(--display);font-weight:700;font-size:clamp(15px,1.25vw,17px);letter-spacing:.14em;text-transform:uppercase;
+  box-shadow:0 0 22px 2px rgba(181,101,76,.55);transition:transform .25s, box-shadow .25s, background-color .25s, color .25s;
+}
+.cta-final-btn svg{width:20px;height:20px;fill:currentColor;flex:none}
+.cta-final-btn:hover{transform:translateY(-3px);background:var(--copper);color:var(--white);box-shadow:0 0 30px 4px rgba(181,101,76,.7)}
+.cta-final-btn:focus-visible{outline:2px solid var(--white);outline-offset:4px}
+
+/* ---------- LOCALIZAÇÃO ---------- */
+.location{
+  --loc-bg:#f7f4f2;--line:#ecdcd5;--muted:#6f6763;--soft:#9a8f8a;
+  background:var(--loc-bg);
+  padding-block:clamp(64px,7.5vw,112px);
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+}
+.location-inner{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,5vw,72px);align-items:start}
+.location .eyebrow{text-align:left;text-indent:0;letter-spacing:.3em}
+.location h2{margin:16px 0 0;font-family:var(--display);font-weight:700;color:var(--ink);text-transform:uppercase;
+  font-size:clamp(34px,4.4vw,62px);line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
+.location h2 em{font-style:normal;color:var(--copper)}
+.loc-lead{margin:clamp(20px,2.2vw,30px) 0 0;max-width:34em;font-family:var(--display);font-size:clamp(17px,1.5vw,21px);line-height:1.65;color:var(--muted)}
+.loc-card{margin-top:clamp(32px,3.6vw,52px);padding-left:clamp(0px,3vw,40px);border-left:2px solid var(--line)}
+.loc-card h3{margin:0;font-family:var(--display);font-weight:700;color:var(--ink);font-size:clamp(24px,2.4vw,34px);line-height:1.15;text-transform:uppercase;letter-spacing:-.005em}
+.loc-city{margin:10px 0 0;font-family:var(--display);font-size:clamp(17px,1.4vw,20px);color:var(--muted)}
+.loc-points{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.loc-points li{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:600;font-size:clamp(16px,1.3vw,18px);color:var(--ink)}
+.loc-points li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--copper);flex:none}
+.location .todo{color:var(--soft);font-style:italic}
+.loc-actions{margin-top:clamp(26px,2.6vw,36px);display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.loc-btn{display:inline-flex;align-items:center;gap:10px;padding:17px 34px;border-radius:999px;
+  font-family:var(--display);font-weight:700;font-size:15.5px;letter-spacing:.16em;text-transform:uppercase;
+  transition:transform .25s, box-shadow .25s, background-color .25s, color .25s, border-color .25s}
+.loc-btn svg{width:19px;height:19px;flex:none}
+.loc-btn--primary{background:var(--copper);color:var(--white);box-shadow:0 14px 26px -12px rgba(181,101,76,.7)}
+.loc-btn--primary svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.loc-btn--primary:hover{transform:translateY(-3px);box-shadow:0 0 22px 2px var(--shadow)}
+.loc-btn--ghost{background:var(--white);color:var(--copper);border:1px solid var(--line)}
+.loc-btn--ghost svg{fill:currentColor}
+.loc-btn--ghost:hover{background:var(--copper);border-color:var(--copper);color:var(--white);box-shadow:0 0 16px 1px var(--shadow)}
+.loc-btn:focus-visible{outline:2px solid var(--copper);outline-offset:4px}
+
+.loc-media{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,1.6vw,22px);margin-top:clamp(0px,6vw,90px)}
+.loc-frame{padding:10px;border-radius:28px;background:var(--white);box-shadow:0 22px 40px -28px rgba(80,40,28,.45)}
+.loc-map{grid-column:1/-1}
+.map{position:relative;max-width:100%;border-radius:20px;overflow:hidden;background:#efe6e1}
+.map svg.map-art{position:absolute;inset:0;width:100%;height:100%}
+.map-pin{position:absolute;left:71.9%;top:29%;width:40px;transform:translate(-50%,-100%);filter:drop-shadow(0 6px 6px rgba(80,40,28,.35))}
+.map-pin::after{content:"";position:absolute;left:50%;top:100%;width:44px;height:44px;border-radius:50%;transform:translate(-50%,-50%);
+  background:rgba(181,101,76,.25);animation:map-ping 2.4s ease-out infinite;z-index:-1}
+@keyframes map-ping{0%{transform:translate(-50%,-50%) scale(.3);opacity:1}100%{transform:translate(-50%,-50%) scale(1.6);opacity:0}}
+.map-label{position:absolute;left:71.9%;top:29%;transform:translate(14px,-120%);padding:3px 9px;border-radius:999px;background:var(--white);
+  font-family:var(--display);font-weight:700;font-size:12.5px;color:var(--copper);box-shadow:0 3px 10px -4px rgba(60,30,20,.35);white-space:nowrap}
+.map-live{position:absolute;inset:0;display:none}
+.map-live iframe{width:100%;height:100%;border:0;display:block}
+.map.is-live .map-live{display:block}
+.map.is-live .map-label,.map.is-live .map-pin{display:none}
+.map.is-live .map-card{top:auto;bottom:clamp(10px,1.4vw,18px)}
+.map-view{position:relative;aspect-ratio:1494/922;max-width:100%}
+.map-img{display:block;width:100%;height:100%;object-fit:cover}
+.map-attr{position:absolute;right:8px;bottom:6px;padding:1px 6px;border-radius:4px;background:rgba(255,255,255,.8);font-family:Arial,sans-serif;font-size:10px;color:#555}
+.map.is-live .map-attr{display:none}
+@media (max-width:600px){
+  .map{aspect-ratio:auto;background:var(--white)}
+  .loc-map .map .map-card{position:static;max-width:none;margin:10px 0 0;box-shadow:none;padding:6px 6px 4px}
+}
+.map-card{position:absolute;left:clamp(10px,1.4vw,18px);bottom:clamp(10px,1.4vw,18px);max-width:min(78%,340px);padding:14px 16px;border-radius:12px;background:var(--white);box-shadow:0 8px 22px -10px rgba(60,30,20,.35)}
+.map-card strong{display:block;font-family:var(--display);font-weight:700;font-size:16px;color:var(--ink)}
+.map-card span{display:block;margin-top:2px;font-family:var(--display);font-size:14px;color:var(--soft);font-style:italic}
+.map-open{margin-top:12px;display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:var(--copper);color:var(--white);
+  font-family:var(--display);font-weight:600;font-size:14.5px;transition:background-color .2s}
+.map-open:hover{background:#9a4c36}
+.map-open svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.loc-photo{margin:0;position:relative}
+.loc-photo img{display:block;width:100%;height:auto;aspect-ratio:1/1.03;max-width:100%;object-fit:cover;border-radius:20px}
+.loc-photo figcaption{position:absolute;left:22px;bottom:22px;padding:5px 12px;border-radius:999px;background:rgba(43,38,37,.6);color:var(--white);
+  backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.04em}
+.photo-ph{aspect-ratio:1/1.03;max-width:100%;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:16px;
+  background:radial-gradient(90% 100% at 30% 20%,#f6e7e0,#e9d2c7);color:var(--copper);
+  font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.photo-ph svg{width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:900px){.location-inner{grid-template-columns:1fr}.loc-media{margin-top:0}}
+@media (max-width:480px){.loc-btn{width:100%;justify-content:center;padding-inline:20px;letter-spacing:.1em}.loc-actions{align-items:stretch}}
+
+/* ---------- EFEITO DE ENTRADA DOS TEXTOS (mesmo do projeto de referência) ---------- */
+.js [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .9s ease var(--reveal-delay,0s),transform .9s ease var(--reveal-delay,0s)!important}
+.js [data-reveal].is-visible{opacity:1;transform:none}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}.card:hover{transform:none}}
+/* a faixa de destaques roda sempre, mesmo com "reduzir movimento" ativado */
+.ticker .ticker-track{animation:ticker 38s linear infinite!important}
+.hero-deco-glow{animation:deco-pulse 4.5s ease-in-out infinite!important}
+</style>
+
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="#inicio" aria-label="Andressa Moraes — início"><img src="img/logo.png" alt="Logo Andressa Moraes"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#inicio">Home</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="social">
+      <a href="https://wa.me/5598983047003" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="img/whatsapp.png" alt=""></a>
+      <a href="https://www.instagram.com/drandressamoraes/" target="_blank" rel="noopener" aria-label="Instagram @drandressamoraes"><img src="img/instagram.png" alt=""></a>
+      <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><img src="img/facebook.png" alt=""></a>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero" aria-label="Apresentação">
+    <div class="hero-deco" id="hero-deco" aria-hidden="true"><canvas class="hero-deco-canvas" id="hero-deco-canvas"></canvas><span class="hero-deco-glow"></span><span class="hero-deco-tooth" id="hero-deco-tooth"><img src="img/dente-cobre.webp" alt="" width="1798" height="1011"></span></div>
+    <div class="hero-inner">
+      <h1>Do <em>cuidado diário</em><br class="br-d"> aos tratamentos mais<br class="br-d"> complexos.</h1>
+      <p class="lead">Cada indicação parte de <strong>diagnóstico, planejamento e conversa clara</strong><br class="br-d"> sobre as opções adequadas ao seu momento. Com condições que<br class="br-d"> cabem no seu bolso.</p>
+      <a class="cta" href="#contato">Solicite seu<br>orçamento</a>
+    </div>
+    <div class="hero-photo" role="img" aria-label="Dra. Andressa Moraes, dentista"></div>
+  </section>
+  <div class="ticker" role="region" aria-label="Destaques da clínica">
+    <div class="ticker-track">
+      <ul class="ticker-list"><li>+35 anos de tradição</li><li>+40.000 pacientes</li><li>Especialistas em implantes</li><li>Parcelamento sem juros</li><li>Pop Center – Cohab, São Luís/MA</li><li aria-hidden="true">+35 anos de tradição</li><li aria-hidden="true">+40.000 pacientes</li><li aria-hidden="true">Especialistas em implantes</li><li aria-hidden="true">Parcelamento sem juros</li><li aria-hidden="true">Pop Center – Cohab, São Luís/MA</li></ul>
+      <ul class="ticker-list" aria-hidden="true"><li>+35 anos de tradição</li><li>+40.000 pacientes</li><li>Especialistas em implantes</li><li>Parcelamento sem juros</li><li>Pop Center – Cohab, São Luís/MA</li><li>+35 anos de tradição</li><li>+40.000 pacientes</li><li>Especialistas em implantes</li><li>Parcelamento sem juros</li><li>Pop Center – Cohab, São Luís/MA</li></ul>
+    </div>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 1 1 6.98 3.86Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+  </svg>
+
+  <section class="services" id="servicos" aria-labelledby="servicos-titulo">
+    <div class="services-inner">
+      <header class="services-head">
+        <p class="eyebrow" data-reveal>Serviços</p>
+        <h2 id="servicos-titulo" data-reveal>Tudo o que seu <em>sorriso</em> precisa, em um só lugar</h2>
+        <span class="rule" aria-hidden="true" data-reveal></span>
+        <p class="services-lead" data-reveal>Atendemos todas as especialidades odontológicas para adultos e crianças, com equipamentos modernos e tratamentos personalizados.</p>
+      </header>
+
+      <div class="stack">
+        <ul class="grid stack-row" style="--i:0">
+          <li class="card">
+            <div class="card-body">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z" transform="translate(1 2) scale(.8)" vector-effect="non-scaling-stroke"/><circle cx="17.6" cy="16.6" r="4"/><path d="m15.9 16.7 1.2 1.2 2.3-2.4"/><path d="M20 2.5v3M18.5 4h3"/></svg></span>
+              <h3>Clareamento dental</h3>
+              <p>O clareamento dental é um dos tratamentos estéticos mais procurados por quem deseja um sorriso mais branco, jovem e radiante.</p>
+            </div>
+            <a class="card-cta" href="https://wa.me/5598983047003?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20clareamento%20dental." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          </li>
+          <li class="card">
+            <div class="card-body">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z" transform="translate(.5 2.5) scale(.82)" vector-effect="non-scaling-stroke"/><path d="M19.5 3.5v4M17.5 5.5h4"/><path d="M21 10.5v2M20 11.5h2"/><path d="M16.2 2.8l.6 1"/></svg></span>
+              <h3>Odontologia estética</h3>
+              <p>A estética do sorriso tem grande impacto na autoestima. Harmonizamos forma, cor e proporção dos dentes para você voltar a sorrir com confiança.</p>
+            </div>
+            <a class="card-cta" href="https://wa.me/5598983047003?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20odontologia%20est%C3%A9tica." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          </li>
+          <li class="card">
+            <div class="card-body">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.6c0-1.5 1.4-2.1 2.6-1.7.9.3 1.5.4 2.4.4s1.5-.1 2.4-.4c1.2-.4 2.6.2 2.6 1.7 0 1.6-.7 2.8-1.1 3.9H8.1C7.7 7.4 7 6.2 7 4.6Z"/><path d="M9.5 8.5v2h5v-2"/><path d="M9.2 10.5 10.6 20a1 1 0 0 0 1 .9h.8a1 1 0 0 0 1-.9l1.4-9.5"/><path d="M9.6 13.2h4.8M10 15.9h4M10.4 18.5h3.2"/></svg></span>
+              <h3>Implantes dentários</h3>
+              <p>Os implantes dentários são a solução mais moderna e eficaz para substituir dentes perdidos, devolvendo a função mastigatória e a estética.</p>
+            </div>
+            <a class="card-cta" href="https://wa.me/5598983047003?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20implantes%20dent%C3%A1rios." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          </li>
+        </ul>
+        <ul class="grid stack-row" style="--i:1">
+          <li class="card">
+            <div class="card-body">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z" transform="translate(0 0)" vector-effect="non-scaling-stroke"/><path d="M10.6 7.5c.2 2.4.2 4.8-.4 7.4M13.4 7.5c-.2 2.4-.2 4.8.4 7.4"/></svg></span>
+              <h3>Endodontia</h3>
+              <p>O tratamento de canal, tecnicamente chamado de endodontia, trata infecções ou inflamações na polpa do dente e preserva o seu dente natural.</p>
+            </div>
+            <a class="card-cta" href="https://wa.me/5598983047003?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20endodontia%20%28tratamento%20de%20canal%29." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          </li>
+          <li class="card">
+            <div class="card-body">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z" transform="translate(0 0)" vector-effect="non-scaling-stroke"/><path d="M9.6 9h.01M14.4 9h.01" stroke-width="2.4"/><path d="M10 11.4c1.1 1 2.9 1 4 0"/></svg></span>
+              <h3>Odontopediatria</h3>
+              <p>É a especialidade dedicada à saúde bucal de bebês, crianças e adolescentes. Mais do que tratar problemas dentários, o foco está em prevenir doenças.</p>
+            </div>
+            <a class="card-cta" href="https://wa.me/5598983047003?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20odontopediatria." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          </li>
+          <li class="card">
+            <div class="card-body">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="10" rx="3.5"/><path d="M7.3 7v10M12 7v10M16.7 7v10"/><path d="M2.5 12h19"/><rect x="4" y="10.8" width="1.9" height="2.4" rx=".4"/><rect x="8.7" y="10.8" width="1.9" height="2.4" rx=".4"/><rect x="13.4" y="10.8" width="1.9" height="2.4" rx=".4"/><rect x="18.1" y="10.8" width="1.9" height="2.4" rx=".4"/></svg></span>
+              <h3>Ortodontia</h3>
+              <p>A ortodontia corrige o posicionamento dos dentes e dos ossos maxilares, proporcionando um sorriso mais harmônico, saudável e funcional.</p>
+            </div>
+            <a class="card-cta" href="https://wa.me/5598983047003?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20ortodontia." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          </li>
+        </ul>
+        <ul class="grid stack-row" style="--i:2">
+          <li class="card">
+            <div class="card-body">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7.5c2.6 1.7 5.6 2.6 9 2.6s6.4-.9 9-2.6"/><path d="M3.8 8.9l.9 5.4c.3 1.7 1.7 2.9 3.4 2.9h7.8c1.7 0 3.1-1.2 3.4-2.9l.9-5.4"/><path d="M8.2 10v7.2M12 10.3v6.9M15.8 10v7.2"/><path d="M5 13.4h14"/></svg></span>
+              <h3>Reabilitação oral</h3>
+              <p>A reabilitação oral é um conjunto de tratamentos planejados para restaurar totalmente a saúde, a estética e a funcionalidade do sorriso.</p>
+            </div>
+            <a class="card-cta" href="https://wa.me/5598983047003?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20reabilita%C3%A7%C3%A3o%20oral." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          </li>
+          <li class="card">
+            <div class="card-body">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.8 12.6V8.6c0-2.6 1.6-4.1 4.2-4.1s4.2 1.5 4.2 4.1v4"/><path d="M3 13.8c2 0 2.6-1.5 4.5-1.5s2.5 1.5 4.5 1.5 2.6-1.5 4.5-1.5 2.5 1.5 4.5 1.5"/><path d="M9 14.6v4.3c0 1 .6 1.6 1.3 1.6s1.1-.6 1.2-1.5l.5-2.8.5 2.8c.1.9.5 1.5 1.2 1.5s1.3-.6 1.3-1.6v-4.3"/><path d="M20.5 2.5 18 8.6"/><path d="M19.4 4.6l1 .4"/></svg></span>
+              <h3>Periodontia</h3>
+              <p>A periodontia é responsável pela prevenção, diagnóstico e tratamento das doenças que afetam a gengiva e os tecidos de suporte dos dentes.</p>
+            </div>
+            <a class="card-cta" href="https://wa.me/5598983047003?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20periodontia." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          </li>
+          <li class="card">
+            <div class="card-body">
+              <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7.5V4.5a1.5 1.5 0 0 1 1.5-1.5h3M16.5 3h3A1.5 1.5 0 0 1 21 4.5v3M21 16.5v3a1.5 1.5 0 0 1-1.5 1.5h-3M7.5 21h-3A1.5 1.5 0 0 1 3 19.5v-3"/><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z" transform="translate(6 5.6) scale(.5)" vector-effect="non-scaling-stroke"/><path d="M2 12.6h20" stroke-dasharray="1.6 1.8"/></svg></span>
+              <h3>Escaneamento digital</h3>
+              <p>O escaneamento oral digital substitui os antigos moldes de massa por imagens em alta resolução, deixando o diagnóstico mais preciso e o atendimento mais confortável.</p>
+            </div>
+            <a class="card-cta" href="https://wa.me/5598983047003?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20escaneamento%20digital." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Números do consultório">
+    <div class="stats-box">
+      <ul class="stats-list">
+        <li class="stat"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 10h3.5v11H3zM25.5 10H29v11h-3.5z"/><path d="M6.5 11.5h3l3.5-2.5h4.5l-5 4c-1 .8-.6 2.2.7 2.2.6 0 1.1-.2 1.6-.6l2.7-2.1 7.9 6.5"/><path d="M25.5 19.5h-1.2"/><path d="M6.5 19.5h1.6l4.6 4c.8.7 2 .6 2.6-.3M15.6 21.4l1.6 1.3c.8.6 1.9.5 2.5-.3M18.4 19.4l1.6 1.3c.8.6 1.9.5 2.5-.3.5-.6.5-1.4 0-2"/><path d="M17.5 9l3 .1 1.5 1.4h3.5"/></svg><p class="stat-num" data-count="50000" data-prefix="+" data-suffix="">+50.000</p><p class="stat-label">Pacientes atendidos</p></li>
+        <li class="stat"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z" transform="translate(1 2) scale(1.05)"/><path d="M23.5 16.5l4.5 1.6v3.4c0 2.7-1.9 4.6-4.5 5.5-2.6-.9-4.5-2.8-4.5-5.5v-3.4z" fill="var(--copper)"/><path d="m21.6 21.6 1.4 1.4 2.6-2.8"/></svg><p class="stat-num" data-count="34" data-prefix="+" data-suffix="">+34</p><p class="stat-label">Anos de experiência</p></li>
+        <li class="stat"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7.2 22.4 19.6 10l2.8 2.8-12.4 12.4a2 2 0 0 1-2.8 0 2 2 0 0 1 0-2.8Z"/><circle cx="5.6" cy="26.4" r="2.6"/><circle cx="5.6" cy="26.4" r=".9"/><path d="M19.6 10l2.4-2.4 2.8 2.8-2.4 2.4M23.4 6.2l1.5-2.6 3.6 1.9"/><path d="M11.5 19.6l.01.01M13.3 17.8l.01.01M15.1 16l.01.01" stroke-width="2"/><circle cx="18.2" cy="14.1" r="1"/></svg><p class="stat-num" data-count="7" data-prefix="+" data-suffix="">+7</p><p class="stat-label">Especialidades</p></li>
+        <li class="stat"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 12h14l4 5.5L16 29 5 17.5z"/><path d="M5 17.5h22M12 12l-2.2 5.5L16 29l6.2-11.5L20 12M16 12l-3.8 5.5M16 12l3.8 5.5"/><path d="M16 3.5v3M10.5 5.5l1.3 2.3M21.5 5.5l-1.3 2.3"/></svg><p class="stat-num" data-count="100" data-prefix="" data-suffix="%">100%</p><p class="stat-label">De excelência</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="results" id="resultados" aria-labelledby="resultados-titulo">
+    <div class="results-inner">
+      <header class="results-head">
+        <p class="eyebrow">Resultados</p>
+        <h2 id="resultados-titulo">Antes e <em>depois</em></h2>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="results-lead"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M3 12h18"/></svg>Arraste a linha sobre cada foto para comparar o antes e o depois.</p>
+      </header>
+      <ul class="ba-grid">
+        <li class="ba-item">
+          <div class="ba">
+            <div class="ba-layer ba-after"><div class="ba-ph"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/><path d="M19.5 1.8v3M18 3.3h3"/></svg>Foto depois</div></div>
+            <div class="ba-layer ba-before"><div class="ba-ph"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/></svg>Foto antes</div></div>
+            <span class="ba-tag ba-tag--before">Antes</span><span class="ba-tag ba-tag--after">Depois</span>
+            <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9.5 7 4.5 12l5 5zM14.5 7l5 5-5 5z"/></svg></span></div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" id="ba-1" aria-label="Comparar antes e depois: Clareamento – Gengivoplastia – Resinas anteriores">
+          </div>
+          <p class="ba-cap">Clareamento – Gengivoplastia – Resinas anteriores</p>
+        </li>
+        <li class="ba-item">
+          <div class="ba">
+            <div class="ba-layer ba-after"><div class="ba-ph"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/><path d="M19.5 1.8v3M18 3.3h3"/></svg>Foto depois</div></div>
+            <div class="ba-layer ba-before"><div class="ba-ph"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/></svg>Foto antes</div></div>
+            <span class="ba-tag ba-tag--before">Antes</span><span class="ba-tag ba-tag--after">Depois</span>
+            <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9.5 7 4.5 12l5 5zM14.5 7l5 5-5 5z"/></svg></span></div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" id="ba-2" aria-label="Comparar antes e depois: Clareamento – Gengivoplastia – Resinas fotopolimerizáveis anteriores">
+          </div>
+          <p class="ba-cap">Clareamento – Gengivoplastia – Resinas fotopolimerizáveis anteriores</p>
+        </li>
+        <li class="ba-item">
+          <div class="ba">
+            <div class="ba-layer ba-after"><div class="ba-ph"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/><path d="M19.5 1.8v3M18 3.3h3"/></svg>Foto depois</div></div>
+            <div class="ba-layer ba-before"><div class="ba-ph"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/></svg>Foto antes</div></div>
+            <span class="ba-tag ba-tag--before">Antes</span><span class="ba-tag ba-tag--after">Depois</span>
+            <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9.5 7 4.5 12l5 5zM14.5 7l5 5-5 5z"/></svg></span></div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" id="ba-3" aria-label="Comparar antes e depois: Clareamento">
+          </div>
+          <p class="ba-cap">Clareamento</p>
+        </li>
+        <li class="ba-item">
+          <div class="ba">
+            <div class="ba-layer ba-after"><div class="ba-ph"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/><path d="M19.5 1.8v3M18 3.3h3"/></svg>Foto depois</div></div>
+            <div class="ba-layer ba-before"><div class="ba-ph"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/></svg>Foto antes</div></div>
+            <span class="ba-tag ba-tag--before">Antes</span><span class="ba-tag ba-tag--after">Depois</span>
+            <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9.5 7 4.5 12l5 5zM14.5 7l5 5-5 5z"/></svg></span></div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" id="ba-4" aria-label="Comparar antes e depois: Clareamento">
+          </div>
+          <p class="ba-cap">Clareamento</p>
+        </li>
+        <li class="ba-item">
+          <div class="ba">
+            <div class="ba-layer ba-after"><div class="ba-ph"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/><path d="M19.5 1.8v3M18 3.3h3"/></svg>Foto depois</div></div>
+            <div class="ba-layer ba-before"><div class="ba-ph"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/></svg>Foto antes</div></div>
+            <span class="ba-tag ba-tag--before">Antes</span><span class="ba-tag ba-tag--after">Depois</span>
+            <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9.5 7 4.5 12l5 5zM14.5 7l5 5-5 5z"/></svg></span></div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" id="ba-5" aria-label="Comparar antes e depois: Gengivoplastia – Facetas diretas em resina composta">
+          </div>
+          <p class="ba-cap">Gengivoplastia – Facetas diretas em resina composta</p>
+        </li>
+        <li class="ba-item">
+          <div class="ba">
+            <div class="ba-layer ba-after"><div class="ba-ph"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/><path d="M19.5 1.8v3M18 3.3h3"/></svg>Foto depois</div></div>
+            <div class="ba-layer ba-before"><div class="ba-ph"><svg viewBox="0 0 24 24"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/></svg>Foto antes</div></div>
+            <span class="ba-tag ba-tag--before">Antes</span><span class="ba-tag ba-tag--after">Depois</span>
+            <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9.5 7 4.5 12l5 5zM14.5 7l5 5-5 5z"/></svg></span></div>
+            <input class="ba-range" type="range" min="0" max="100" value="50" id="ba-6" aria-label="Comparar antes e depois: Ortodontia – Facetas de resina em paciente idosa periodontalmente comprometida">
+          </div>
+          <p class="ba-cap">Ortodontia – Facetas de resina em paciente idosa periodontalmente comprometida</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-titulo">
+    <div class="faq-inner">
+      <header class="faq-head">
+        <p class="eyebrow">Perguntas frequentes</p>
+        <h2 id="faq-titulo">Tudo que você <em>precisa saber</em></h2>
+        <span class="rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Quais serviços a Dra. Andressa Moraes oferece?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="faq-answer"><p>Oferecemos odontologia completa para adultos e crianças: implante dentário, facetas em porcelana e resina, prótese dentária, tratamento de canal, clareamento, ortodontia (aparelho), cirurgia de extração, gengivoplastia, gengivectomia, RX e avaliação.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Onde fica o consultório?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="faq-answer"><p>O consultório fica no <strong>Pop Center, na Cohab, em São Luís/MA</strong>. Na seção de localização logo abaixo você encontra o mapa e o botão para traçar a rota até lá.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Como agendar uma avaliação?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="faq-answer"><p>É só chamar no <strong>WhatsApp</strong> pelo ícone no topo da página ou pelo botão de qualquer especialidade. Escolhemos juntos o melhor dia e horário para você.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Atendem crianças?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="faq-answer"><p>Sim. Atendemos adultos e crianças, com um atendimento tranquilo e adaptado a cada idade, para que a ida ao dentista seja uma experiência positiva desde cedo.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Quanto custa um implante dentário ou faceta?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="faq-answer"><p>O valor depende de cada caso. Depois da avaliação, você recebe um <strong>planejamento com o orçamento detalhado</strong> e as opções de pagamento, com condições que cabem no seu bolso.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Onde posso ver avaliações de pacientes?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+          <div class="faq-answer"><p>Acompanhe nosso trabalho e os depoimentos de pacientes no Instagram e no Facebook, pelos ícones no topo da página.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+  <section class="location" id="localizacao" aria-labelledby="loc-titulo">
+    <div class="location-inner">
+      <div class="loc-text">
+        <p class="eyebrow">São Luís • Cohab</p>
+        <h2 id="loc-titulo"><em>Fácil de chegar</em>, pertinho de você</h2>
+        <p class="loc-lead">O consultório da Dra. Andressa Moraes fica no Pop Center, na Cohab, em São Luís, em uma região de fácil acesso para quem trabalha, estuda ou circula pelo bairro.</p>
+        <div class="loc-card">
+          <h3>Pop Center – Cohab</h3>
+          <p class="loc-city">Av. Jerônimo de Albuquerque, Cohab Anil I · São Luís/MA</p>
+          <ul class="loc-points"><li>Atendimento dentro do Pop Center</li></ul>
+          <div class="loc-actions">
+            <a class="loc-btn loc-btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Pop+Center+S%C3%A3o+Lu%C3%ADs&amp;destination_place_id=ChIJmdXbGEmR9gcR7xmQtw8ctLU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></svg>Ver rota no Maps</a>
+            <a class="loc-btn loc-btn--ghost" href="https://wa.me/5598983047003?text=Ol%C3%A1%2C%20Dra.%20Andressa!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+      <div class="loc-media">
+        <div class="loc-frame loc-map">
+          <div class="map">
+            <div class="map-view">
+              <img class="map-img" src="img/mapa-pop-center.webp" alt="Mapa com a localização do Pop Center, entre a Av. Alcino Bílio e a Rua Seis, na Cohab, em São Luís" width="1494" height="922" loading="lazy">
+              <div class="map-live" id="map-live" data-src="https://maps.google.com/maps?q=Pop+Center,+Av.+Jer%C3%B4nimo+de+Albuquerque,+Cohab+Anil+I,+S%C3%A3o+Lu%C3%ADs+-+MA,+65052-050&amp;z=17&amp;hl=pt-BR&amp;output=embed"></div>
+              <span class="map-attr">Dados cartográficos ©2026 Google</span>
+            </div>
+            <div class="map-card">
+              <strong>Consultório Dra. Andressa Moraes</strong>
+              <span style="font-style:normal">Pop Center · Av. Jerônimo de Albuquerque<br>Cohab Anil I, São Luís/MA</span>
+              <a class="map-open" href="https://www.google.com/maps/search/?api=1&amp;query=Pop+Center+S%C3%A3o+Lu%C3%ADs&amp;query_place_id=ChIJmdXbGEmR9gcR7xmQtw8ctLU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Abrir no Maps</a>
+            </div>
+          </div>
+        </div>
+        <figure class="loc-frame loc-photo"><img src="img/fachada.webp" alt="Fachada do consultório da Dra. Andressa Moraes, com o letreiro Consultório Odontológico" width="1800" height="1110" loading="lazy" style="object-position:50% 34%"><figcaption>Fachada do consultório</figcaption></figure>
+        <figure class="loc-frame loc-photo"><img src="img/rua-pop-center.webp" alt="Rua em frente ao Pop Center, na Cohab, com a fileira de lojas de telhado de cerâmica" width="1800" height="794" loading="lazy" style="object-position:24% 50%"><figcaption>Pop Center, Cohab</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final" aria-labelledby="cta-final-titulo">
+    <div class="cta-frame">
+      <p class="eyebrow">Agende sua avaliação</p>
+      <h2 id="cta-final-titulo">Pronto para cuidar do seu <em>sorriso</em>?</h2>
+      <p class="cta-final-lead">Converse com a Dra. Andressa Moraes e dê o primeiro passo para um atendimento claro, acolhedor e planejado para a sua rotina.</p>
+      <a class="cta-final-btn" href="https://wa.me/5598983047003?text=Ol%C3%A1%2C%20Dra.%20Andressa!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Agendar pelo WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contato">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <img src="img/logo.png" alt="Andressa Moraes">
+        <p>Do cuidado diário aos tratamentos mais complexos, com diagnóstico, planejamento e conversa clara.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Localização</h3>
+        <address>
+          Pop Center – Av. Jerônimo de Albuquerque<br>
+          Cohab Anil I, São Luís/MA<br>
+          CEP 65052-050
+        </address>
+      </div>
+      <div class="footer-col">
+        <h3>Contato</h3>
+        <ul class="footer-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-width="2.4"/></svg><a href="https://www.instagram.com/drandressamoraes/" target="_blank" rel="noopener">@drandressamoraes</a></li>
+          <li><svg aria-hidden="true"><use href="#wa"/></svg><a href="https://wa.me/5598983047003" target="_blank" rel="noopener">(98) 98304-7003</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg><a href="https://facebook.com/" target="_blank" rel="noopener" class="todo">Facebook</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Responsável técnica</h3>
+        <address>
+          Dra. Andressa Moraes<br>
+          <span class="todo">CRO UF 00000</span><br>
+          Cirurgiã-dentista
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Dra. Andressa Moraes · Odontologia. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<aside class="wa-float is-min" id="wa-float" aria-label="Atendimento pelo WhatsApp">
+  <a class="wa-link" href="https://wa.me/5598983047003?text=Ol%C3%A1%2C%20Dra.%20Andressa!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+    <span class="wa-icon" aria-hidden="true">
+      <svg viewBox="0 0 100 100">
+        <defs>
+          <linearGradient id="waRing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ece6e3"/></linearGradient>
+          <radialGradient id="waCopper" cx="38%" cy="28%" r="80%"><stop offset="0" stop-color="#f2b498"/><stop offset=".45" stop-color="#c97556"/><stop offset="1" stop-color="#8f4029"/></radialGradient>
+          <linearGradient id="waGloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          <linearGradient id="waPhone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3e6e0"/></linearGradient>
+        </defs>
+        <!-- balão branco externo com rabicho -->
+        <path d="M50 4a44 44 0 0 0-38.6 65.2L5 94l25.4-6.3A44 44 0 1 0 50 4Z" fill="url(#waRing)"/>
+        <path d="M50 4a44 44 0 0 0-38.6 65.2L5 94l25.4-6.3A44 44 0 1 0 50 4Z" fill="none" stroke="#d9cbc5" stroke-width=".8"/>
+        <!-- disco cobre -->
+        <circle cx="50" cy="48" r="35" fill="url(#waCopper)"/>
+        <circle cx="50" cy="48" r="35" fill="none" stroke="#7d3824" stroke-opacity=".35" stroke-width="1"/>
+        <!-- telefone -->
+        <path d="M38.2 30.5c1.1-.9 2.8-.8 3.8.3l4.8 5.6c.9 1.1.9 2.7-.1 3.7l-2.7 2.8c1.6 3.6 4.8 7.3 8.6 9.4l2.9-2.5c1.1-.9 2.6-.9 3.7 0l5.4 4.9c1.1 1 1.2 2.7.2 3.8l-2.3 2.6c-2.1 2.3-5.4 3.1-8.3 1.9-9.9-4.1-17.5-11.8-21.4-21.7-1.1-2.8-.3-6 1.9-8l3.5-2.8Z" fill="url(#waPhone)"/>
+        <!-- brilho superior -->
+        <ellipse cx="45" cy="27" rx="24" ry="12" fill="url(#waGloss)" opacity=".55"/>
+      </svg>
+    </span>
+  </a>
+</aside>
+<script>
+(function(){
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.ba').forEach(function(ba){
+    var range=ba.querySelector('.ba-range'),tb=ba.querySelector('.ba-tag--before'),ta=ba.querySelector('.ba-tag--after'),drag=false;
+    function set(v){
+      v=Math.max(0,Math.min(100,v));
+      ba.style.setProperty('--pos',v+'%');range.value=Math.round(v);
+      tb.style.opacity=v<14?0:1;ta.style.opacity=v>86?0:1;
+    }
+    function fromEvent(e){var r=ba.getBoundingClientRect();return (e.clientX-r.left)/r.width*100}
+    ba.addEventListener('pointerdown',function(e){
+      if(e.pointerType==='mouse'&&e.button!==0)return;
+      drag=true;ba.classList.add('is-drag');ba._stop=true;set(fromEvent(e));
+      try{ba.setPointerCapture(e.pointerId)}catch(_){}
+    });
+    ba.addEventListener('pointermove',function(e){if(drag){set(fromEvent(e));}});
+    function end(){drag=false;ba.classList.remove('is-drag')}
+    ba.addEventListener('pointerup',end);ba.addEventListener('pointercancel',end);
+    range.addEventListener('input',function(){ba._stop=true;set(+range.value)});
+    set(50);
+    ba._intro=function(){
+      if(reduce||ba._stop)return;
+      var t0=null,dur=1600;
+      function step(t){
+        if(ba._stop)return;
+        if(!t0)t0=t;var p=Math.min(1,(t-t0)/dur);
+        set(50+Math.sin(p*Math.PI*2)*16*(1-p));
+        if(p<1)requestAnimationFrame(step);else set(50);
+      }
+      requestAnimationFrame(step);
+    };
+  });
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var ba=en.target;setTimeout(ba._intro,150*(ba._idx||0));io.unobserve(ba);}})},{threshold:.6});
+    document.querySelectorAll('.ba').forEach(function(ba,i){ba._idx=i%3;io.observe(ba)});
+  }
+})();
+</script>
+<script>
+(function(){
+  var els=[].slice.call(document.querySelectorAll('.stat-num'));
+  if(!els.length)return;
+  function fmt(n){return n.toLocaleString('pt-BR')}
+  function show(el,v){el.textContent=(el.dataset.prefix||'')+fmt(v)+(el.dataset.suffix||'')}
+  // todos os números começam em zero
+  els.forEach(function(el){show(el,0)});
+  var started=false;
+  function start(){
+    if(started)return;started=true;
+    var t0=null,dur=2200;
+    function step(t){
+      if(!t0)t0=t;var p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);
+      els.forEach(function(el){show(el,Math.round(+el.dataset.count*e))});
+      if(p<1)requestAnimationFrame(step);
+    }
+    // pequena pausa para o zero ser visto antes da contagem
+    setTimeout(function(){requestAnimationFrame(step)},350);
+  }
+  if(!('IntersectionObserver' in window)){els.forEach(function(el){show(el,+el.dataset.count)});return}
+  // a contagem só começa quando os números estão inteiros na tela
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(en){if(en.isIntersecting&&en.intersectionRatio>=.99){start();io.disconnect()}});
+  },{threshold:[0,1]});
+  els.forEach(function(el){io.observe(el)});
+})();
+</script>
+<script>
+(function(){
+  var rows=[].slice.call(document.querySelectorAll('.stack-row'));
+  if(!rows.length)return;
+  var mq=window.matchMedia('(min-width: 901px)'),rm=window.matchMedia('(prefers-reduced-motion: reduce)'),ticking=false;
+  function clamp(v){return Math.max(0,Math.min(1,v))}
+  function reset(){rows.forEach(function(r){r.style.transform='';r.style.opacity=''})}
+  function update(){
+    ticking=false;
+    if(!mq.matches){reset();return}
+    var vh=window.innerHeight;
+    rows.forEach(function(r,i){
+      var rect=r.getBoundingClientRect(),rise=0,op=1,scale=1,dim=0;
+      // cada linha sobe para a sua posição assim que é revelada na tela
+      var p=clamp((vh-rect.top)/(vh*0.45));
+      rise=(1-p)*120;op=.15+.85*p;
+      var next=rows[i+1];
+      if(next){
+        var stick=parseFloat(getComputedStyle(r).top)||0;
+        var nt=next.getBoundingClientRect().top;
+        // progresso do próximo bloco cobrindo este
+        var cover=clamp(1-(nt-stick)/Math.max(1,rect.height));
+        scale=1-cover*.06;op=op*(1-cover*.35);
+      }
+      r.style.transform='translateY('+rise.toFixed(1)+'px) scale('+scale.toFixed(4)+')';
+      r.style.opacity=op.toFixed(3);
+    });
+  }
+  function req(){if(!ticking){ticking=true;requestAnimationFrame(update)}}
+  window.addEventListener('scroll',req,{passive:true});
+  window.addEventListener('resize',req);
+  (mq.addEventListener?mq.addEventListener('change',req):mq.addListener(req));
+  update();
+})();
+</script>
+<script>
+(function(){
+  // Mapa real do Google: carrega no site publicado. Na prévia do Claude o mapa externo é bloqueado,
+  // então lá aparece o mapa ilustrado com o pino no Pop Center.
+  var box=document.getElementById('map-live');if(!box)return;
+  var host=location.hostname||'';
+  if(/claude|anthropic/i.test(host))return;
+  var f=document.createElement('iframe');
+  f.src=box.dataset.src;f.title='Mapa: Pop Center, Av. Jerônimo de Albuquerque, Cohab Anil I, São Luís/MA';
+  f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.allowFullscreen=true;
+  // se o navegador bloquear o mapa externo, volta para o mapa ilustrado
+  document.addEventListener('securitypolicyviolation',function(e){
+    if(/frame/.test(e.violatedDirective||e.effectiveDirective||'')&&/google/.test(e.blockedURI||'')){
+      box.innerHTML='';box.parentNode.classList.remove('is-live');
+    }
+  });
+  box.appendChild(f);box.parentNode.classList.add('is-live');
+})();
+</script>
+<script>
+(function(){
+  // só mostra o dente quando sobra espaço suficiente acima da foto
+  var d=document.getElementById('hero-deco');if(!d)return;
+  var hero=d.parentNode,tooth=document.getElementById('hero-deco-tooth');
+  var cv=document.getElementById('hero-deco-canvas'),ctx=cv.getContext('2d');
+  var COP=[181,101,76],LIGHT=[222,160,134],DEEP=[140,62,40];
+  function rgba(c,a){return 'rgba('+c[0]+','+c[1]+','+c[2]+','+Math.max(0,a).toFixed(3)+')'}
+  function rng(seed){return function(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}}
+  var stat=null,fils=[],pulses=[],W=0,H=0,cx=0,cy=0,dpr=1,raf=0,visible=true;
+  // física do "puxão": posição atual, velocidade e alvo do dente
+  var pos={x:0,y:0},vel={x:0,y:0},tgt={x:0,y:0};
+  function build(){
+    W=d.clientWidth;H=d.clientHeight;
+    // tamanho do dente: 140% do espaço livre, mas nunca menor que 240px (ele pode passar um pouco das bordas)
+    TS=Math.max(H*1.4,240);tooth.style.height=TS+'px';dpr=Math.min(2,window.devicePixelRatio||1);cx=W/2;cy=H/2;
+    cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+    stat=document.createElement('canvas');stat.width=cv.width;stat.height=cv.height;
+    var g=stat.getContext('2d');g.scale(dpr,dpr);
+    var r=rng(20261107),rx=H*.22,ry=H*.30;fils=[];
+    for(var j=0;j<140;j++){var px=r()*W,py=H*(.08+r()*.84),pr=.6+r()*1.6;g.fillStyle=rgba(COP,.15+r()*.35);g.beginPath();g.arc(px,py,pr,0,7);g.fill()}
+    [-1,1].forEach(function(side){
+      for(var i=0;i<22;i++){
+        var main=i<12,row=TR[main?3+Math.floor(r()*20):Math.floor(r()*TR.length)],SS=TS;
+        // o fio nasce exatamente no contorno do dente (esquerda ou direita), 3px para dentro
+        var x=cx+(side<0?row[1]:row[2])*SS-side*3,y=cy+row[0]*SS;
+        var pts=[[x,y]],spread=(r()-.5)*2,ph1=r()*6,ph2=r()*6,amp=16+r()*44,step=16+r()*12,targetY=cy+spread*H*.42;
+        while(side>0?x<W+40:x>-40){
+          x+=side*step;var prog=Math.abs(x-cx)/(W/2);
+          y+=(targetY-y)*.035+Math.sin(prog*9+ph1)*amp*.06+Math.sin(prog*23+ph2)*amp*.025;
+          y=Math.max(H*.06,Math.min(H*.94,y));pts.push([x,y]);
+        }
+        var f={pts:pts,side:side,wid:main?.9+r()*.9:.6+r()*.5,al:main?.38+r()*.3:.16+r()*.2,br:[],nd:[]};
+        for(var k=6;k<pts.length-4;k+=6+Math.floor(r()*10)){
+          if(r()<.55)f.br.push({k:k,len:14+r()*46,dir:r()<.5?-1:1,b:.4+r()*.6,rad:1.2+r()*1.8});
+          if(r()<.25)f.nd.push({k:k,rad:1+r()*1.6});
+        }
+        fils.push(f);
+      }
+    });
+    pulses=[];for(var q=0;q<22;q++)pulses.push({f:fils[Math.floor(r()*fils.length)],t:r(),v:.0006+r()*.0006});
+  }
+  // quanto cada ponto do filamento acompanha o dente: total junto dele, nada nas bordas
+  var SIG=0,ROT=0,OX=0,OY=0,TS=240;
+  // contorno do dente medido na imagem: [altura, borda esquerda, borda direita] em fração da altura da imagem
+  var TR=[[-0.2745,-0.112,0.1476],[-0.2596,-0.1224,0.1625],[-0.2433,-0.1387,0.1758],[-0.2285,-0.1491,0.1862],[-0.2122,-0.158,0.1951],[-0.1973,-0.161,0.1996],[-0.181,-0.1625,0.1996],[-0.1662,-0.1639,0.201],[-0.1499,-0.1625,0.1996],[-0.135,-0.161,0.1966],[-0.1187,-0.1565,0.1936],[-0.1039,-0.1521,0.1892],[-0.0875,-0.1461,0.1832],[-0.0727,-0.1402,0.1788],[-0.0564,-0.1313,0.1792],[-0.0415,-0.1224,0.1681],[-0.0252,-0.118,0.1506],[-0.0104,-0.118,0.1491],[0.0059,-0.1254,0.1491],[0.0208,-0.1298,0.1491],[0.0371,-0.1209,0.1506],[0.0519,-0.1209,0.1521],[0.0682,-0.1194,0.1506],[0.0831,-0.1165,0.1491],[0.0994,-0.1135,0.1476],[0.1142,-0.1091,0.1447],[0.1306,-0.1046,0.1402],[0.1454,-0.1001,0.1343],[0.1617,-0.0942,0.1283],[0.178,-0.0883,0.1194]];
+  // cada ponto acompanha o dente com peso 1 na ponta presa a ele e vai soltando ao longo do fio
+  function P(pt,x0){
+    var dx=pt[0]-x0,w=Math.exp(-(dx*dx)/(2*SIG*SIG));
+    var rx=pt[0]-cx,ry=pt[1]-cy,c=Math.cos(ROT),sn=Math.sin(ROT);
+    var tx=cx+rx*c-ry*sn+OX,ty=cy+rx*sn+ry*c+OY;
+    return [pt[0]+(tx-pt[0])*w,pt[1]+(ty-pt[1])*w];
+  }
+  function node(g,x,y,rad,al){
+    var hg=g.createRadialGradient(x,y,0,x,y,rad*3.2);hg.addColorStop(0,rgba(LIGHT,al*.55));hg.addColorStop(1,rgba(LIGHT,0));
+    g.fillStyle=hg;g.beginPath();g.arc(x,y,rad*3.2,0,7);g.fill();
+    g.fillStyle='rgba(252,240,234,.9)';g.strokeStyle=rgba(COP,al);g.lineWidth=1;g.beginPath();g.arc(x,y,rad,0,7);g.fill();g.stroke();
+  }
+  function drawFils(g){
+    var stretch=Math.min(1,Math.hypot(pos.x,pos.y)/60);
+    fils.forEach(function(f){
+      var X0=f.pts[0][0],pts=f.pts.map(function(q){return P(q,X0)}),x0=pts[0][0],x1=pts[pts.length-1][0],al=f.al*(1+stretch*.35);
+      var lg=g.createLinearGradient(x0,0,x1,0);lg.addColorStop(0,rgba(DEEP,al));lg.addColorStop(.45,rgba(COP,al*.75));lg.addColorStop(1,rgba(COP,al*.35));
+      g.strokeStyle=lg;g.lineWidth=f.wid*(1-stretch*.25);g.lineCap='round';g.beginPath();g.moveTo(pts[0][0],pts[0][1]);
+      for(var k=1;k<pts.length-1;k++){var mx=(pts[k][0]+pts[k+1][0])/2,my=(pts[k][1]+pts[k+1][1])/2;g.quadraticCurveTo(pts[k][0],pts[k][1],mx,my)}
+      g.stroke();
+      f.br.forEach(function(b){
+        var bx=pts[b.k][0],by=pts[b.k][1],ex=bx+f.side*b.len*.8,ey=by+b.dir*b.len*b.b;
+        g.strokeStyle=rgba(COP,al*.8);g.lineWidth=f.wid*.7;g.beginPath();g.moveTo(bx,by);g.quadraticCurveTo(bx+f.side*b.len*.5,by+b.dir*b.len*.1,ex,ey);g.stroke();
+        node(g,ex,ey,b.rad,al+.15);
+      });
+      f.nd.forEach(function(n){node(g,pts[n.k][0],pts[n.k][1],n.rad,al+.1)});
+    });
+  }
+  function frame(){
+    raf=0;if(!stat)return;
+    // mola: o dente tenta ir até a seta, mas os filamentos o puxam de volta
+    vel.x=(vel.x+(tgt.x-pos.x)*.07)*.84;vel.y=(vel.y+(tgt.y-pos.y)*.07)*.84;
+    pos.x+=vel.x;pos.y+=vel.y;
+    // flutuação suave (antes era CSS) somada ao puxão, aplicada igual ao dente e aos fios
+    var fl=Math.sin(performance.now()/1000*2*Math.PI/9)*4;
+    OX=pos.x;OY=pos.y+fl;ROT=pos.x*.12*Math.PI/180;
+    tooth.style.transform='translate('+OX.toFixed(2)+'px,'+OY.toFixed(2)+'px) rotate('+(pos.x*.12).toFixed(2)+'deg)';
+    ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height);ctx.drawImage(stat,0,0);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    drawFils(ctx);
+    pulses.forEach(function(u){
+      u.t+=u.v;if(u.t>1){u.t=0;u.f=fils[Math.floor(Math.random()*fils.length)];u.v=.0006+Math.random()*.0006}
+      // a bolinha nasce no centro do dente, sai pela lateral e percorre o fio até a borda da tela
+      var pts=u.f.pts,X0=pts[0][0],S0=.1,pt;
+      if(u.t<S0){var k=u.t/S0;k=k*k*(3-2*k);var st=P(pts[0],X0),c0=[cx+TS*.0182+OX,cy-TS*.0694+OY];pt=[c0[0]+(st[0]-c0[0])*k,c0[1]+(st[1]-c0[1])*k]}
+      else{var fi=(u.t-S0)/(1-S0)*(pts.length-1),i0=Math.floor(fi),i1=Math.min(pts.length-1,i0+1),fr=fi-i0,p0=P(pts[i0],X0),p1=P(pts[i1],X0);pt=[p0[0]+(p1[0]-p0[0])*fr,p0[1]+(p1[1]-p0[1])*fr]}
+      var a=Math.min(1,u.t/.04)*Math.min(1,(1-u.t)/.06);
+      var gr=ctx.createRadialGradient(pt[0],pt[1],0,pt[0],pt[1],5);gr.addColorStop(0,'rgba(255,236,226,'+(.95*a).toFixed(3)+')');gr.addColorStop(.4,rgba([214,138,108],.6*a));gr.addColorStop(1,rgba(LIGHT,0));
+      ctx.fillStyle=gr;ctx.beginPath();ctx.arc(pt[0],pt[1],5,0,7);ctx.fill();
+    });
+    if(visible)raf=requestAnimationFrame(frame);
+  }
+  // a seta do mouse atrai o dente quando passa por perto dele
+  hero.addEventListener('mousemove',function(e){
+    if(d.classList.contains('is-off'))return;
+    var rc=d.getBoundingClientRect(),mx=e.clientX-(rc.left+cx),my=e.clientY-(rc.top+cy),dist=Math.hypot(mx,my),R=H*.75;
+    if(dist<R){
+      var MAX=H*.16,k=MAX*(1-Math.exp(-dist/(H*.35)))/Math.max(dist,1); // elástico: quanto mais longe, mais resiste
+      tgt.x=mx*k;tgt.y=my*k;
+    }else{tgt.x=0;tgt.y=0}
+  });
+  hero.addEventListener('mouseleave',function(){tgt.x=0;tgt.y=0});
+  function fit(){
+    d.classList.remove('is-off');
+    var off=d.getBoundingClientRect().height<70;d.classList.toggle('is-off',off);
+    if(off){cancelAnimationFrame(raf);raf=0;return}
+    build();SIG=Math.max(W*.09,H*.45);if(!raf)raf=requestAnimationFrame(frame);
+  }
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){visible=es[0].isIntersecting;if(visible&&!raf&&!d.classList.contains('is-off'))raf=requestAnimationFrame(frame)}).observe(d)}
+  var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fit,120)});fit();
+})();
+</script>
+<script>
+(function(){
+  // textos surgem subindo 24px com fade, um após o outro (0,18s), quando 20% aparece na tela
+  var items=[].slice.call(document.querySelectorAll('[data-reveal]'));
+  if(!('IntersectionObserver' in window)){items.forEach(function(el){el.classList.add('is-visible')});return}
+  items.forEach(function(el,i){el.style.setProperty('--reveal-delay',(i*0.18)+'s')});
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('is-visible');io.unobserve(en.target)}})},{threshold:.2});
+  items.forEach(function(el){io.observe(el)});
+})();
+</script>
+
+</body></html>
