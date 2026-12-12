@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Links Dra. Andressa Moraes</title>
+<meta name="claude:search" content="Página de links (estilo linktree) de um consultório odontológico. Mostra a foto e o logo da dentista e botões grandes para agendar pelo WhatsApp, abrir o Instagram, ver o site, traçar a rota no mapa e escolher a especialidade. Visual claro em branco e cobre, pensado para celular.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--copper:#b5654c;--deep:#9a4c36;--ink:#3d3d3d;--body:#5a524f;--line:#ecdcd5;--chip:#f8efeb;--bg:#f7f4f2;--btn:#f9f7f6}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--body);font:16px/1.5 "Source Sans 3","Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;
+  padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) env(safe-area-inset-bottom,0) env(safe-area-inset-left,0)}
+a{color:inherit;text-decoration:none}
+.page{max-width:480px;margin:0 auto;min-height:100svh;background:#fff;display:flex;flex-direction:column;box-shadow:0 0 60px -30px rgba(110,50,32,.35)}
+
+/* topo com a foto */
+.cover{position:relative;overflow:hidden;background:#f6f3f1}
+.cover>img{display:block;width:100%;height:auto}
+.cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16%;background:linear-gradient(180deg,rgba(255,255,255,0),#fff)}
+.logo{position:absolute;left:14px;top:12px;z-index:2;display:block;width:112px}
+.logo img{display:block;width:100%;height:auto}
+
+.intro{position:relative;z-index:2;margin-top:6px;padding:0 22px;text-align:center}
+h1{margin:0;font-weight:700;color:var(--ink);font-size:clamp(30px,8.4vw,38px);line-height:1.05;text-transform:uppercase;letter-spacing:-.01em}
+h1 span{color:var(--copper)}
+.role{margin:8px 0 0;font-size:17px;color:var(--body)}
+.place{display:inline-flex;align-items:center;gap:6px;margin-top:12px;padding:6px 14px;border-radius:999px;background:var(--chip);color:var(--deep);font-weight:600;font-size:14px}
+.place svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* botões */
+.links{list-style:none;margin:26px 0 0;padding:0 18px;display:flex;flex-direction:column;gap:12px}
+.lk{display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 18px 10px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font-weight:700;font-size:17px;line-height:1.15;
+  transition:transform .2s,box-shadow .2s,border-color .2s,background-color .2s}
+.lk small{display:block;font-weight:400;font-size:14px;color:#857a75;margin-top:2px}
+.lk .ic{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--chip);color:var(--copper)}
+.lk .ic svg{width:22px;height:22px}
+.lk .go{margin-left:auto;flex:none;width:18px;height:18px;fill:none;stroke:var(--copper);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lk:hover{transform:translateY(-2px);border-color:#dfc3b8;box-shadow:0 12px 26px -16px rgba(181,101,76,.55)}
+.lk:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+.lk.main{background:linear-gradient(100deg,#c27358 0%,var(--copper) 45%,var(--deep) 100%);border-color:transparent;color:#fff;box-shadow:0 0 22px 1px rgba(181,101,76,.45)}
+.lk.main small{color:rgba(255,255,255,.88)}
+.lk.main .ic{background:rgba(255,255,255,.18);color:#fff}
+.lk.main .go{stroke:#fff}
+.lk.main:hover{box-shadow:0 0 30px 3px rgba(181,101,76,.6)}
+
+/* especialidades */
+.spec{margin:30px 18px 0;padding:22px 18px 20px;border-radius:24px;background:var(--bg)}
+.spec h2{margin:0;text-align:center;font-weight:700;color:var(--ink);font-size:20px;text-transform:uppercase;line-height:1.1}
+.spec p{margin:6px 0 0;text-align:center;font-size:15px;color:#857a75}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--copper);font-weight:600;font-size:15px;transition:background-color .2s,color .2s,border-color .2s}
+.chips a:hover{background:var(--copper);border-color:var(--copper);color:#fff}
+.chips a:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
+
+/* números */
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:22px 18px 0;padding:18px 8px;border-radius:20px;color:#fff;text-align:center;
+  background:linear-gradient(105deg,#c27358 0%,var(--copper) 45%,var(--deep) 100%)}
+.nums b{display:block;font-size:26px;line-height:1}
+.nums span{display:block;margin-top:6px;font-size:13.5px;line-height:1.25;color:rgba(255,255,255,.9)}
+
+footer{margin-top:auto;padding:28px 20px 30px;text-align:center;font-size:13.5px;color:#9a8f8a}
+footer a{color:var(--copper);font-weight:600}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="cover">
+    <img src="img/dra-andressa-jaleco.jpg" alt="Dra. Andressa Moraes de jaleco, sorrindo e segurando um espelho clínico no consultório">
+    <span class="logo"><img src="img/logo.png" alt="Logo Andressa Moraes Odontologia"></span>
+  </header>
+
+  <section class="intro">
+    <h1>Dra. Andressa <span>Moraes</span></h1>
+    <p class="role">Cirurgiã-dentista · adultos e crianças</p>
+    <span class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Pop Center · Cohab, São Luís/MA</span>
+  </section>
+
+  <ul class="links" id="links"></ul>
+
+  <section class="spec" aria-labelledby="spec-t">
+    <h2 id="spec-t">Agende por especialidade</h2>
+    <p>Toque no tratamento e fale direto no WhatsApp.</p>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <div class="nums" aria-label="Números do consultório">
+    <div><b>+50 mil</b><span>pacientes atendidos</span></div>
+    <div><b>+34</b><span>anos de experiência</span></div>
+    <div><b>+7</b><span>especialidades</span></div>
+  </div>
+
+  <footer>
+    <p>Av. Jerônimo de Albuquerque, Pop Center<br>Cohab Anil I, São Luís/MA · (98) 98304-7003</p>
+    <p>© 2026 Dra. Andressa Moraes · Odontologia</p>
+  </footer>
+</div>
+
+<script>
+{
+  const WA='https://wa.me/5598983047003';
+  const msg=t=>WA+'?text='+encodeURIComponent(t);
+  const ic={
+    wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.23 8.23 0 1 1 6.98 3.86Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.230-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.230 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>',
+    ig:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-width="2.6"/></svg>',
+    web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg>',
+    map:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+    smile:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5c-2.2 0-3.8 1.9-3.6 4.4.2 2.3 1 3.6 1.5 5.4.6 2.4.7 7.2 2.6 7.2 1.6 0 1.4-4.4 2.4-5.6.5-.6 1.7-.6 2.2 0 1 1.2.8 5.6 2.4 5.6 1.9 0 2-4.8 2.6-7.2.5-1.8 1.3-3.1 1.5-5.4.2-2.5-1.4-4.4-3.6-4.4-1.8 0-2.6 1-4 1s-2.2-1-4-1Z"/></svg>'
+  };
+  const go='<svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>';
+  const links=[
+    {c:'main',i:'wa',t:'Agendar avaliação',s:'Fale agora no WhatsApp',h:msg('Olá, Dra. Andressa! Gostaria de agendar uma avaliação.')},
+    {i:'smile',t:'Solicitar orçamento',s:'Condições que cabem no bolso',h:msg('Olá, Dra. Andressa! Gostaria de solicitar um orçamento.')},
+    {i:'ig',t:'Instagram',s:'@drandressamoraes',h:'https://www.instagram.com/drandressamoraes/'},
+    {i:'web',t:'Conheça o site',s:'Tratamentos, resultados e dúvidas',h:'https://mayconrool.github.io/draandressamoraes/'},
+    {i:'map',t:'Como chegar',s:'Rota até o Pop Center no Maps',h:'https://www.google.com/maps/dir/?api=1&destination=Pop+Center+S%C3%A3o+Lu%C3%ADs&destination_place_id=ChIJmdXbGEmR9gcR7xmQtw8ctLU'}
+  ];
+  document.getElementById('links').innerHTML=links.map(l=>`<li><a class="lk ${l.c||''}" href="${l.h}" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">${ic[l.i]}</span><span>${l.t}<small>${l.s}</small></span>${go}</a></li>`).join('');
+  const specs=['Clareamento','Implantes','Estética','Canal','Ortodontia','Odontopediatria','Periodontia','Reabilitação oral','Escaneamento digital'];
+  document.getElementById('chips').innerHTML=specs.map(s=>`<a href="${msg('Olá, Dra. Andressa! Gostaria de agendar uma avaliação de '+s.toLowerCase()+'.')}" target="_blank" rel="noopener">${s}</a>`).join('');
+}
+</script>
+</body>
+</html>
