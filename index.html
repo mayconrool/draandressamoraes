@@ -719,36 +719,36 @@ h1 em{font-style:normal;color:var(--copper)}
         </li>
         <li class="ba-item">
           <div class="ba">
-            <div class="ba-layer ba-after"><img src="img/resultados/conjugado-depois.jpg" alt="Depois: Clareamento conjugado – consultório e caseiro" width="910" height="444" loading="lazy"></div>
-            <div class="ba-layer ba-before"><img src="img/resultados/conjugado-antes.jpg" alt="Antes: Clareamento conjugado – consultório e caseiro" width="910" height="444" loading="lazy"></div>
+            <div class="ba-layer ba-after"><img src="img/resultados/facetas-depois.jpg" alt="Depois: Facetas – dente escurecido e desgastado" width="910" height="444" loading="lazy"></div>
+            <div class="ba-layer ba-before"><img src="img/resultados/facetas-antes.jpg" alt="Antes: Facetas – dente escurecido e desgastado" width="910" height="444" loading="lazy"></div>
             <span class="ba-tag ba-tag--before">Antes</span><span class="ba-tag ba-tag--after">Depois</span>
             <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9.5 7 4.5 12l5 5zM14.5 7l5 5-5 5z"/></svg></span></div>
-            <input class="ba-range" type="range" min="0" max="100" value="50" id="ba-2" aria-label="Comparar antes e depois: Clareamento conjugado – consultório e caseiro">
+            <input class="ba-range" type="range" min="0" max="100" value="50" id="ba-2" aria-label="Comparar antes e depois: Facetas – dente escurecido e desgastado">
           </div>
-          <p class="ba-cap">Clareamento conjugado – consultório e caseiro</p>
+          <p class="ba-cap">Facetas – dente escurecido e desgastado</p>
+        </li>
+        <li class="ba-item">
+          <div class="ba" style="--pos:64%">
+            <div class="ba-layer ba-after"><img src="img/resultados/diastema-depois.jpg" alt="Depois: Fechamento de diastema" width="910" height="444" loading="lazy"></div>
+            <div class="ba-layer ba-before"><img src="img/resultados/diastema-antes.jpg" alt="Antes: Fechamento de diastema" width="910" height="444" loading="lazy"></div>
+            <span class="ba-tag ba-tag--before">Antes</span><span class="ba-tag ba-tag--after">Depois</span>
+            <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9.5 7 4.5 12l5 5zM14.5 7l5 5-5 5z"/></svg></span></div>
+            <input class="ba-range" type="range" min="0" max="100" value="64" id="ba-3" aria-label="Comparar antes e depois: Fechamento de diastema">
+          </div>
+          <p class="ba-cap">Fechamento de diastema</p>
         </li>
         <li class="ba-item">
           <div class="ba">
-            <div class="ba-layer ba-after"><img src="img/resultados/escurecido-depois.jpg" alt="Depois: Dente escurecido – recuperação da cor" width="910" height="444" loading="lazy"></div>
-            <div class="ba-layer ba-before"><img src="img/resultados/escurecido-antes.jpg" alt="Antes: Dente escurecido – recuperação da cor" width="910" height="444" loading="lazy"></div>
+            <div class="ba-layer ba-after"><img src="img/resultados/orto-depois.jpg" alt="Depois: Ortodontia – alinhamento e clareamento" width="910" height="444" loading="lazy"></div>
+            <div class="ba-layer ba-before"><img src="img/resultados/orto-antes.jpg" alt="Antes: Ortodontia – alinhamento e clareamento" width="910" height="444" loading="lazy"></div>
             <span class="ba-tag ba-tag--before">Antes</span><span class="ba-tag ba-tag--after">Depois</span>
             <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9.5 7 4.5 12l5 5zM14.5 7l5 5-5 5z"/></svg></span></div>
-            <input class="ba-range" type="range" min="0" max="100" value="50" id="ba-3" aria-label="Comparar antes e depois: Dente escurecido – recuperação da cor">
+            <input class="ba-range" type="range" min="0" max="100" value="50" id="ba-4" aria-label="Comparar antes e depois: Ortodontia – alinhamento e clareamento">
           </div>
-          <p class="ba-cap">Dente escurecido – recuperação da cor</p>
-        </li>
-        <li class="ba-item">
-          <div class="ba">
-            <div class="ba-layer ba-after"><img src="img/resultados/orto-depois.jpg" alt="Depois: Ortodontia – alinhamento em andamento" width="910" height="444" loading="lazy"></div>
-            <div class="ba-layer ba-before"><img src="img/resultados/orto-antes.jpg" alt="Antes: Ortodontia – alinhamento em andamento" width="910" height="444" loading="lazy"></div>
-            <span class="ba-tag ba-tag--before">Antes</span><span class="ba-tag ba-tag--after">Depois</span>
-            <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 24 24"><path d="M9.5 7 4.5 12l5 5zM14.5 7l5 5-5 5z"/></svg></span></div>
-            <input class="ba-range" type="range" min="0" max="100" value="50" id="ba-4" aria-label="Comparar antes e depois: Ortodontia – alinhamento em andamento">
-          </div>
-          <p class="ba-cap">Ortodontia – alinhamento em andamento</p>
+          <p class="ba-cap">Ortodontia – alinhamento e clareamento</p>
         </li>
       </ul>
-      <p class="ba-note">Casos reais de pacientes da Dra. Andressa Moraes. Resultados variam de pessoa para pessoa.</p>
+      <p class="ba-note">Imagens ilustrativas. Resultados variam de pessoa para pessoa.</p>
     </div>
   </section>
 
@@ -901,7 +901,7 @@ h1 em{font-style:normal;color:var(--copper)}
 (function(){
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.querySelectorAll('.ba').forEach(function(ba){
-    var range=ba.querySelector('.ba-range'),tb=ba.querySelector('.ba-tag--before'),ta=ba.querySelector('.ba-tag--after'),drag=false;
+    var range=ba.querySelector('.ba-range'),tb=ba.querySelector('.ba-tag--before'),ta=ba.querySelector('.ba-tag--after'),drag=false,start=+range.value||50;
     function set(v){
       v=Math.max(0,Math.min(100,v));
       ba.style.setProperty('--pos',v+'%');range.value=Math.round(v);
@@ -917,15 +917,15 @@ h1 em{font-style:normal;color:var(--copper)}
     function end(){drag=false;ba.classList.remove('is-drag')}
     ba.addEventListener('pointerup',end);ba.addEventListener('pointercancel',end);
     range.addEventListener('input',function(){ba._stop=true;set(+range.value)});
-    set(50);
+    set(start);
     ba._intro=function(){
       if(reduce||ba._stop)return;
       var t0=null,dur=1600;
       function step(t){
         if(ba._stop)return;
         if(!t0)t0=t;var p=Math.min(1,(t-t0)/dur);
-        set(50+Math.sin(p*Math.PI*2)*16*(1-p));
-        if(p<1)requestAnimationFrame(step);else set(50);
+        set(start+Math.sin(p*Math.PI*2)*16*(1-p));
+        if(p<1)requestAnimationFrame(step);else set(start);
       }
       requestAnimationFrame(step);
     };
